@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.div-amarillo {
+    width: 100%;
+    height: 40px;
+    background-color: #ffd200;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div-amarillo a {
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+    font-weight: 700;
+}
+
+header nav {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header nav a{
+    color: black;
+    text-decoration: none;
+}
+
+ main figure img {
+    width: 100%;
+    height: auto;
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 60%;
+    margin: 40px auto;
+    gap: 40px;
+}
+
+article section {
+    margin-bottom: 20px;
+}
+main h2{
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    font-size: 32px;
+}
+
+main {
+    border-bottom: solid 2px black;
+}
